@@ -3,11 +3,11 @@
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "neoforge": "21.1.262",
-  "version": "57a18d89",
+  "version": "b6cba68b",
   "mirrorDirs": [
     "mods"
   ],
-  "commit": "ae02530473d6b0964f0629449429441691f5cc84",
+  "commit": "e19906faf53307f49483886783ff01a0e2f33be0",
   "files": [
     {
       "path": "config/derisomod-client.toml",
@@ -103,11 +103,6 @@
       "path": "mods/derisomod_ylvia-0.48.422.jar",
       "sha1": "b0eccdbce70daf1a09fafc9363d73c466a916977",
       "size": 44456802
-    },
-    {
-      "path": "mods/Essential_1-5-0-1_neoforge_1-21-1.jar",
-      "sha1": "bcdade1307e9f927d6e7544b798dbddb613704c5",
-      "size": 51428972
     },
     {
       "path": "mods/geckolib-neoforge-1.21.1-4.9.3.jar",
