@@ -117,9 +117,14 @@ async function fetchManifest() {
   const commit = /^[0-9a-f]{40}$/.test(String(m.commit || '')) ? m.commit : BRANCH;
   return {
     version: String(m.version), minecraft: String(m.minecraft || '1.21.1'), neoforge: String(m.neoforge || '21.1.262'),
-    commit, files: m.files.map(f => ({ path: f.path, sha1: f.sha1, size: Number(f.size) })),
+    commit, files: m.files.map(f => ({ path: f.path, sha1: f.sha1, size: Number(f.size), url: releaseUrl(f.url) })),
     mirrorDirs: Array.isArray(m.mirrorDirs) ? m.mirrorDirs.map(String) : ['mods'],
   };
+}
+// Los mods grandes no caben en el repositorio (GitHub: 100 MB por archivo): van en una release y el manifest trae su
+// "url". Solo se aceptan las de las releases de este repositorio; el sha1 se comprueba igual que en los demás.
+function releaseUrl(u) {
+  return typeof u === 'string' && u.startsWith(`https://github.com/${REPO}/releases/download/`) ? u : null;
 }
 function rawUrl(m, p) {
   let u = `${RAW_BASE}/${m.commit}/` + ('modpack/' + p).split('/').map(encodeURIComponent).join('/');
@@ -187,7 +192,7 @@ async function apply(gameDir, p, progress = () => {}) {
     const target = safeResolve(gameDir, f.path);
     await fsp.mkdir(path.dirname(target), { recursive: true });
     const tmp = target + '.part';
-    const r = await fetch(rawUrl(p.manifest, f.path), { headers: UA });
+    const r = await fetch(f.url || rawUrl(p.manifest, f.path), { headers: UA });
     if (r.status !== 200) throw new Error(`No se pudo descargar ${f.path} (HTTP ${r.status})`);
     let fileDone = 0;
     const counter = new (require('stream').Transform)({
