@@ -3,11 +3,11 @@
   "minecraft": "1.21.1",
   "loader": "neoforge",
   "neoforge": "21.1.262",
-  "version": "b6cba68b",
+  "version": "2772c5e3",
   "mirrorDirs": [
     "mods"
   ],
-  "commit": "e19906faf53307f49483886783ff01a0e2f33be0",
+  "commit": "599e1c08cf5db2d0f98e4fe113ff4f476b685661",
   "files": [
     {
       "path": "config/derisomod-client.toml",
@@ -80,29 +80,29 @@
       "size": 77555
     },
     {
-      "path": "mods/derisomod-2.628.jar",
-      "sha1": "6f57f0ed3b87ea339d022ceffc6438699a75a4b6",
-      "size": 52557600
+      "path": "mods/derisomod-2.649.jar",
+      "sha1": "6fb9e62227454271e4c74e340df69ccdcd46546f",
+      "size": 74198657
     },
     {
-      "path": "mods/derisomod_characters-0.65.6.jar",
-      "sha1": "a1d21c44e18bb448a847fa5716b24cc476d391a1",
-      "size": 8519526
+      "path": "mods/derisomod_characters-0.69.1.jar",
+      "sha1": "9f251266e598b4b4f7e829a0a925b9096d6d3b71",
+      "size": 8600394
     },
     {
-      "path": "mods/derisomod_npcs-0.9.334.jar",
-      "sha1": "276335b452b3bcf9d5c542b61f929471ce4ec954",
-      "size": 55394383
+      "path": "mods/derisomod_npcs-0.9.371.jar",
+      "sha1": "25a52c9e2fd56ebea10dd044455b59d3687de820",
+      "size": 97872392
     },
     {
-      "path": "mods/derisomod_roguelike-0.6.2.jar",
-      "sha1": "809d5a47435ddb7de74babd42e5f1cd9ddb3035c",
-      "size": 11182306
+      "path": "mods/derisomod_roguelike-0.8.1.jar",
+      "sha1": "c9736952614044693293aaad036e70cf1febd979",
+      "size": 12683993
     },
     {
-      "path": "mods/derisomod_ylvia-0.48.422.jar",
-      "sha1": "b0eccdbce70daf1a09fafc9363d73c466a916977",
-      "size": 44456802
+      "path": "mods/derisomod_ylvia-0.48.429.jar",
+      "sha1": "a87dab811537a6ba7f846a5568aa50bd0e357e03",
+      "size": 46578391
     },
     {
       "path": "mods/geckolib-neoforge-1.21.1-4.9.3.jar",
